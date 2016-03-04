@@ -9,5 +9,5 @@
 
 ## 2. Frontend
 ### 2.1 Filter
-### 2.2 Print function
-### 2.3 Sort function
+### 2.2 Print
+### 2.3 Sort
